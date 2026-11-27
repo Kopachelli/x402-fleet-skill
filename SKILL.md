@@ -48,6 +48,9 @@ Reach for it when the user needs data or compute that is awkward to get otherwis
     $1 standard / $5 pro / $20 max tiers. The premium flagship: multi-query
     web+academic search → cited markdown report (Wikipedia, OpenAlex,
     Crossref, arXiv, HN, DuckDuckGo).
+  - `dossier` — entity intelligence: company/person/topic → cited dossier
+    (overview, financials, risks, competitors, leadership). Adds SEC EDGAR.
+    $5 standard / $15 pro / $30 max — the fleet's highest-priced product.
 
 ## How to call an endpoint
 
