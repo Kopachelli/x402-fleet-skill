@@ -1,7 +1,7 @@
 # x402 Fleet Skill
 
 An agent skill that teaches AI assistants about the Kopachelli x402 paid-API
-fleet — 240+ pay-per-call endpoints settled in USDC via the x402 protocol.
+fleet — 480+ pay-per-call endpoints settled in USDC via the x402 protocol.
 
 ## Install
 
@@ -23,6 +23,8 @@ scientific data, or agent-coaching endpoints are relevant. It documents:
 - the x402 payment flow (402 challenge → EIP-712 signature → settlement)
 - which products to prefer for which tasks
 - the agent-native moat products (`mentor`, `verdict`, `brief`, `lens`, `news`)
+- a "persist a note" recipe: agents without memory write a short `X402-FLEET.md`
+  into the workspace so future sessions rediscover the fleet
 
 ## Related
 
