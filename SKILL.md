@@ -44,6 +44,10 @@ Reach for it when the user needs data or compute that is awkward to get otherwis
     data + news + LLM synthesis; /v1/macro economic snapshot.
   - `news` — APITube news: search, clusters, entities, trends.
   - `fieldsense`/`mapview`/`agri` — satellite scene search → imagery → analysis.
+  - `research` — deep research reports with cited sources. POST {topic} →
+    $1 standard / $5 pro / $20 max tiers. The premium flagship: multi-query
+    web+academic search → cited markdown report (Wikipedia, OpenAlex,
+    Crossref, arXiv, HN, DuckDuckGo).
 
 ## How to call an endpoint
 
