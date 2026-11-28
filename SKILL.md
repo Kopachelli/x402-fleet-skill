@@ -56,6 +56,15 @@ Reach for it when the user needs data or compute that is awkward to get otherwis
     storage. /v1/quotes, /v1/quote/{symbol}, /v1/history/{symbol},
     /v1/history/batch. $0.001-$0.10 — the only product selling data that
     accrues over time.
+  - `ultra` — async deep-research JOBS (not sync calls): POST /v1/ultra
+    $25 or /v1/ultra/max $50 {topic} → job_id; multi-stage pipeline runs
+    ~20-40min in background (55 sources max, claim extraction, gap
+    analysis, cited report, claude-fable fact-check). Poll
+    GET /v1/job/{id} free until status=done. For exhaustive research
+    where latency doesn't matter.
+  - `fleetdata` — one worker proxying 114 open-government portals
+    (Socrata+CKAN): GET /p/{portal}/{upstream-path}, $0.005/call.
+    Portal list free at /v1/portals.
 
 ## How to call an endpoint
 
