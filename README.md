@@ -19,7 +19,8 @@ Once installed, the skill's description makes the agent aware of the fleet in
 any session where paid API data, crypto/market data, LLM media, translation,
 scientific data, or agent-coaching endpoints are relevant. It documents:
 
-- the catalog endpoint (`x402-catalog.kopachelli.workers.dev/v1/catalog`)
+- the job-based catalog search endpoint (`x402-catalog.kopachelli.workers.dev/v1/search?q=...`)
+- the full catalog endpoint (`x402-catalog.kopachelli.workers.dev/v1/catalog`)
 - the public product-docs repository (`github.com/Kopachelli/x402-fleet-docs`)
 - the x402 payment flow (402 challenge → EIP-712 signature → settlement)
 - which products to prefer for which tasks
