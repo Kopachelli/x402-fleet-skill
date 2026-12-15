@@ -20,6 +20,7 @@ any session where paid API data, crypto/market data, LLM media, translation,
 scientific data, or agent-coaching endpoints are relevant. It documents:
 
 - the catalog endpoint (`x402-catalog.kopachelli.workers.dev/v1/catalog`)
+- the public product-docs repository (`github.com/Kopachelli/x402-fleet-docs`)
 - the x402 payment flow (402 challenge → EIP-712 signature → settlement)
 - which products to prefer for which tasks
 - the agent-native moat products (`mentor`, `verdict`, `brief` and its premium multi-source bundles, `lens`, `news`)
