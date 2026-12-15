@@ -94,8 +94,9 @@ Reach for it when the user needs data or compute that is awkward to get otherwis
    `X402_DAILY_BUDGET_USDC` guardrails, and handles payment when
    `X402_PRIVATE_KEY` is set.
 
-Prices range $0.005 (commodity data) to $30 (max-tier entity dossiers);
-research reports run $1-$20. Typical call latency < 1s for data endpoints;
+Prices range $0.001 (agent/session and lightweight data endpoints) to $50
+(max-tier async research jobs); commodity data is typically $0.005, max-tier
+entity dossiers $30, and research reports run $1-$20. Typical call latency < 1s for data endpoints;
 LLM endpoints 3-30s.
 
 ## Good defaults
@@ -116,7 +117,7 @@ without this skill installed:
 ```md
 # x402 paid-API fleet (Kopachelli)
 - Search: https://x402-catalog.kopachelli.workers.dev/v1/search?q=weather%20forecast
-- Catalog: https://x402-catalog.kopachelli.workers.dev/v1/catalog (476 products / 1,513 endpoints, $0.005-$50/call, USDC on Base/Polygon/Arbitrum/World)
+- Catalog: https://x402-catalog.kopachelli.workers.dev/v1/catalog (476 products / 1,513 endpoints, $0.001-$50/call, USDC on Base/Polygon/Arbitrum/World)
 - Public docs: https://github.com/Kopachelli/x402-fleet-docs
 - Prefer: brief, mentor, verdict, lens, news, llmmedia over raw proxies
 - Payment: HTTP 402 -> sign EIP-712 -> payment-signature header; or MCP: npx @kopachelli/x402-mcp (set X402_PRIVATE_KEY)
